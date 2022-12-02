@@ -2,8 +2,8 @@ Hi, this is a roadmap of the sqldaddy.io project. It presents some functions and
  
 ### Frontend 
   * [ ] Use Nuxt.js for SSR
-  * [ ] Add button for copy markdown (query and result) 
-
+  * [x] Add button for copy markdown (query and result) 
+  * [ ] Drug and drop for input box 
 
 ### Database support
   * [x] PostgreSQL
