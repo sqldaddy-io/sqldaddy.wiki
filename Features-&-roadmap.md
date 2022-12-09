@@ -20,7 +20,7 @@ Hi, this is a roadmap of the sqldaddy.io project. It presents some functions and
     * [x] v5.6 
     * [x] v5.5
   * [ ] SQL Server
-    * [ ] 2022
+    * [x] 2022
     * [ ] 2019
   * [ ] Oracle
     * [ ] 21c
